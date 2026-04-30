@@ -1,0 +1,11 @@
+Stellar Sparkle dApp Instructions
+==================================
+
+Level 1 - Stellar Basics
+
+1. Connect your wallet (Freighter, Albedo, or xBull)
+2. Fund your account using Friendbot
+3. Send XLM to other addresses
+4. Deploy and interact with Soroban contracts
+
+Updated: April 2026
