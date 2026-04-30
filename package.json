@@ -1,7 +1,7 @@
 {
   "name": "stellar-dapp",
-  "version": "1.0.0",
-  "description": "My first Stellar dApp",
+  "version": "1.0.1",
+  "description": "Stellar Sparkle dApp - Level 1 Basics",
   "main": "src/script.js",
   "scripts": {
     "start": "parcel src/index.html",
