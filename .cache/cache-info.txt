@@ -1,0 +1,6 @@
+Cache Information
+================
+Stellar Sparkle dApp Cache
+Created: April 2026
+Version: 1.0.1
+Purpose: Development cache for Level 1 Stellar dApp
