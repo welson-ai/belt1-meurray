@@ -1,0 +1,6 @@
+Build Information
+================
+Stellar Sparkle dApp - Level 1 Basics
+Build Date: April 2026
+Version: 1.0.1
+Environment: Development
