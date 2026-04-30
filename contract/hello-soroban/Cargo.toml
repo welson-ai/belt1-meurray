@@ -1,7 +1,8 @@
 [package]
 name = "hello-soroban"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
+description = "Stellar Soroban Counter Contract for Level 1"
 
 [lib]
 crate-type = ["cdylib"]
