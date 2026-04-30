@@ -29,7 +29,7 @@ const NETWORK = WalletNetwork.TESTNET;
 const HORIZON_URL = "https://horizon-testnet.stellar.org";
 const SOROBAN_RPC_URL = "https://soroban-testnet.stellar.org";
 
-// --- Custom Error Types (Level 2 Requirement) ---
+// --- Custom Error Types ---
 class WalletNotConnectedError extends Error {
     constructor() {
         super('Wallet not connected');
@@ -244,7 +244,7 @@ async function incrementCount() {
         .setTimeout(30)
         .build();
 
-        // Simulate (Level 2 requirement - Error Type 2)
+        // Simulate transaction
         const simulation = await rpcServer.simulateTransaction(tx);
         if (rpc.Api.isSimulationError(simulation)) {
             throw new ContractInvocationError(simulation.error);
@@ -262,7 +262,6 @@ async function incrementCount() {
         } else if (result.status === "DUPLICATE") {
              showStatus("Transaction already submitted", "error");
         } else {
-            // Error Type 3
             throw new TransactionFailedError(result.status);
         }
     } catch (e) {
@@ -355,7 +354,6 @@ async function pollTransactionStatus(hash, successMsg) {
             updateBalance();
             return status;
         } else if (status.status === "FAILED") {
-            // Error Type 3
             throw new TransactionFailedError(`Transaction ${hash} failed on-chain`);
         }
         await new Promise(r => setTimeout(r, 2000));

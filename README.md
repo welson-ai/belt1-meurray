@@ -22,24 +22,7 @@ This level covers the fundamental interactions with the Stellar network.
 #### Funding Testnets
 ![Funding Testnets](images/screenshot3.png)
 
-## 💎 Level 2 Checklist Verification
-This project satisfies all the requirements for Level 2:
-
-1.  **3 Error Types Handled**:
-    -   `WalletNotConnectedError` (Type 1): Handles cases where users attempt actions without a connected wallet.
-    -   `ContractInvocationError` (Type 2): Catches failures during Soroban contract simulation (e.g., logic errors).
-    -   `TransactionFailedError` (Type 3): Manages on-chain failures and timeouts during polling.
-2.  **Contract Deployed on Testnet**:
-    -   Users can deploy their own instance of the Counter contract directly via the "Deploy New Contract" button.
-3.  **Contract Called from Frontend**:
-    -   The `incrementCount` and `fetchContractCount` functions interact with the Soroban RPC to read and update contract state.
-4.  **Transaction Status Visible**:
-    -   Real-time status updates (Pending, Success, Error) are shown in the UI.
-    -   Successful transactions provide a direct link to the **Stellar Expert** explorer.
-
----
-
-## 🛠️ Local Setup Instructions
+## ️ Local Setup Instructions
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (v16+ recommended)
