@@ -1,3 +1,9 @@
+/*
+ * Stellar Soroban Counter Contract
+ * Level 1 - Stellar Basics Implementation
+ * Updated: April 2026
+ */
+
 #![no_std]
 use soroban_sdk::{contract, contractimpl, log, symbol_short, Env, Symbol};
 
